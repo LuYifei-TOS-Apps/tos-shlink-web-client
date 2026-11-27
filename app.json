@@ -1,0 +1,33 @@
+{
+  "id": "shlink-web-client",
+  "recipe": "shlink-web-client-v1",
+  "version": "4.9.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-shlink-web-client#readme",
+  "official": "https://github.com/shlinkio/shlink-web-client",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Shlink Web Client",
+      "auth": "Shlink contributors",
+      "descript": "Manage short links in your browser through an existing Shlink server.",
+      "important": "Open port 19400 and connect a reachable Shlink server with its API key.",
+      "release_note": "First TOS release of the standalone Shlink Web Client."
+    },
+    "zh-cn": {
+      "name": "Shlink Web Client",
+      "auth": "Shlink 贡献者",
+      "descript": "在浏览器中连接现有 Shlink 服务，管理短链接。",
+      "important": "使用端口 19400，并在浏览器中填写可访问的 Shlink 服务地址及 API 密钥。",
+      "release_note": "独立 Shlink Web Client 首次发布 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Shlink Web Client",
+      "auth": "Shlink 貢獻者",
+      "descript": "在瀏覽器中連接現有 Shlink 服務，管理短連結。",
+      "important": "使用連接埠 19400，並在瀏覽器中填寫可存取的 Shlink 服務網址及 API 金鑰。",
+      "release_note": "獨立 Shlink Web Client 首次發佈 TOS 版本。"
+    }
+  }
+}
